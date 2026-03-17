@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Page</title>
+</head>
+<body>
+    <h1>Hello from Blade View 👋</h1>
+
+    <p>{{ $message }}</p>
+</body>
+</html>
